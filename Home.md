@@ -2,7 +2,7 @@
 ## Introduction
 This document is an Open Source specification for Fiat and Digital Asset custodians willing to integrate FXCH Self-Custody "PLEDGE" model.
 
-### Members “Self Custody”
+#### Members “Self Custody”
 Members "self-custody" their assets into their own digital “Workspace”, but give FXCH limited powers over a designated Collateral collection of Hot MPC wallets.
 By subjecting these wallets to a set of FXCH specified rules, Members provide a guaranteed, irrevocable access to a security interest.
 
